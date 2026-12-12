@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Disable SourceLink until the SDK supports SHA-256 Git revision IDs. -->
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+</Project>
